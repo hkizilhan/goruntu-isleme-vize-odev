@@ -1,0 +1,13 @@
+# --- Veri seti ve ödev dokümanı (ödev §18.5: GitHub'a yüklenmez) ---
+Fluo-N2DH-GOWT1/
+*.zip
+*.docx
+*.pdf
+.~lock.*
+
+# --- Veri seti görüntüsü içeren şekiller (sadece raporda kullanılır) ---
+figures/private/
+
+# --- Python ve Jupyter'in geçici dosyaları ---
+__pycache__/
+.ipynb_checkpoints/
