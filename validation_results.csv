@@ -1,0 +1,5 @@
+Pipeline,Validation MAE,Validation RMSE,Ortalama süre (s),Seçim
+A (E10),1.4,2.236,0.039,
+B (E11),1.0,1.183,0.052,nihai
+C (E22),1.2,1.414,0.265,
+Baseline,7.6,8.222,0.012,

@@ -1,0 +1,23 @@
+Deney ID,Yoğunluk,Filtre,Segmentasyon,Morfoloji,Parametreler,Dev MAE,Dev Bias
+E01,Orijinal,Filtre yok,Otsu,yok,min_area=50,2.1,0.1
+E02,Kontrast germe,Filtre yok,Otsu,yok,"min_area=50, p_low=0, p_high=99.8",2.0,-0.4
+E03,Histogram eşitleme,Filtre yok,Otsu,yok,min_area=50,455.0,455.0
+E04,CLAHE,Filtre yok,Otsu,yok,"min_area=50, clip=2.0, tiles=8",4.6,-4.6
+E05,Kontrast germe,Gaussian,Otsu,yok,"min_area=50, p_low=0, p_high=99.8, ksize=3",3.3,0.1
+E06,Kontrast germe,Gaussian,Otsu,yok,"min_area=50, p_low=0, p_high=99.8, ksize=5",3.5,-0.9
+E07,Kontrast germe,Median,Otsu,yok,"min_area=50, p_low=0, p_high=99.8, ksize=5",4.4,-2.6
+E08,Kontrast germe,Keskinleştirme,Otsu,yok,"min_area=50, p_low=0, p_high=99.8",5.6,4.8
+E09,Kontrast germe,Filtre yok,Otsu,yok,"min_area=500, p_low=0, p_high=99.8",10.4,-10.4
+E10,Kontrast germe,Filtre yok,Sabit eşik,yok,"min_area=500, p_low=0, p_high=99.8, T=12",0.5,-0.5
+E11,Kontrast germe,Filtre yok,Adaptif eşik,yok,"min_area=500, p_low=0, p_high=99.8, block=101, C=-5",0.6,0.6
+E12,Kontrast germe,Gaussian,Adaptif eşik,yok,"min_area=500, p_low=0, p_high=99.8, block=101, C=-5, ksize=5",1.0,0.4
+E13,Kontrast germe,Filtre yok,Sabit eşik,open 3×3,"min_area=500, p_low=0, p_high=99.8, T=12",2.6,-2.6
+E14,Kontrast germe,Gaussian,Adaptif eşik,erode 5×5,"min_area=500, p_low=0, p_high=99.8, block=101, C=-5, ksize=5",1.7,-1.7
+E15,Kontrast germe,Gaussian,Adaptif eşik,dilate 5×5,"min_area=500, p_low=0, p_high=99.8, block=101, C=-5, ksize=5",1.1,1.1
+E16,Kontrast germe,Gaussian,Adaptif eşik,open 5×5,"min_area=500, p_low=0, p_high=99.8, block=101, C=-5, ksize=5",1.2,-0.4
+E17,Kontrast germe,Gaussian,Adaptif eşik,close 5×5,"min_area=500, p_low=0, p_high=99.8, block=101, C=-5, ksize=5",0.6,0.6
+E18,Kontrast germe,Gaussian,Adaptif eşik,close 9×9,"min_area=500, p_low=0, p_high=99.8, block=101, C=-5, ksize=5",0.7,0.7
+E19,Kontrast germe,Gaussian,Adaptif eşik,open 5×5 → close 5×5,"min_area=500, p_low=0, p_high=99.8, block=101, C=-5, ksize=5",1.2,0.0
+E20,Kontrast germe,Gaussian,Adaptif eşik,close 5×5 → open 5×5,"min_area=500, p_low=0, p_high=99.8, block=101, C=-5, ksize=5",0.6,0.6
+E21,Kontrast germe,Gaussian,Adaptif eşik,close 5×5 → watershed,"min_area=500, p_low=0, p_high=99.8, block=101, C=-5, ksize=5, min_distance=20",4.8,4.8
+E22,Kontrast germe,Gaussian,Adaptif eşik,close 5×5 → fill → watershed,"min_area=500, p_low=0, p_high=99.8, block=101, C=-5, ksize=5, min_distance=20",0.8,0.8
