@@ -1,0 +1,39 @@
+{
+  "seed": 31065,
+  "final_pipeline": {
+    "name": "B (E11)",
+    "experiment_id": "E11",
+    "steps": {
+      "Yoğunluk": "Kontrast germe",
+      "Filtre": "Filtre yok",
+      "Segmentasyon": "Adaptif eşik",
+      "Morfoloji": "yok",
+      "Parametreler": "min_area=500, p_low=0, p_high=99.8, block=101, C=-5"
+    },
+    "config": {
+      "intensity": "stretch",
+      "min_area": 500,
+      "p_low": 0,
+      "p_high": 99.8,
+      "seg": "adaptive",
+      "block": 101,
+      "C": -5
+    },
+    "validation_mae": 1.0,
+    "validation_rmse": 1.183
+  },
+  "baseline": {
+    "experiment_id": "E01",
+    "steps": {
+      "Yoğunluk": "Orijinal",
+      "Filtre": "Filtre yok",
+      "Segmentasyon": "Otsu",
+      "Morfoloji": "yok",
+      "Parametreler": "min_area=50"
+    },
+    "config": {
+      "intensity": "none",
+      "min_area": 50
+    }
+  }
+}
